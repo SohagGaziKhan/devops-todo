@@ -1,0 +1,32 @@
+[
+  {
+    "id": "task-1",
+    "text": "chmod, chown, sudo — permission commands practice koro",
+    "phase": 1,
+    "done": true
+  },
+  {
+    "id": "task-2",
+    "text": "SSH diye remote server-e login koro (key-based auth)",
+    "phase": 1,
+    "done": true
+  },
+  {
+    "id": "task-3",
+    "text": "Nginx reverse proxy config likho (VPS-e)",
+    "phase": 2,
+    "done": true
+  },
+  {
+    "id": "task-4",
+    "text": "MERN app-er Dockerfile lekho (frontend + backend)",
+    "phase": 3,
+    "done": true
+  },
+  {
+    "id": "ce4ea20a-d50f-46cb-9931-a4e64b28fa44",
+    "text": "dev off",
+    "phase": 1,
+    "done": true
+  }
+]
